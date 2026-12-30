@@ -16,7 +16,7 @@
 
 ---
 
-## 🖼️ Screen Preview *(2.0 Design Mockups)*
+## 🖼️ Screen Preview *(Live App Screenshots · Sample Data)*
 
 | 1. Actionable Home Desk 2.0 | 2. Notebook (Text & Paw Checklists) |
 | :---: | :---: |

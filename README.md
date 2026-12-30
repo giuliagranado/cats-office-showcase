@@ -16,7 +16,7 @@
 
 ---
 
-## 🖼️ Prévia das Telas *(Mockups de Referência 2.0)*
+## 🖼️ Prévia das Telas *(Telas Reais do App · Dados Fictícios)*
 
 | 1. Mesa Acionável 2.0 (Home) | 2. Bloco de Notas |
 | :---: | :---: |
